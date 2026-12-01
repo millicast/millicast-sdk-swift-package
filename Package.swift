@@ -23,8 +23,8 @@ let package = Package(
         // Targets can depend on other targets in this package, and on products in packages this package depends on.
         .binaryTarget(
             name: "MillicastSDK",
-            url: "https://github.com/millicast/millicast-native-sdk/releases/download/v2.7.0/MillicastSDK-2.7.0.xcframework.zip",
-            checksum: "c1b0e0d450854d685b4c8fafee3d189c4fd4a1caf2196a95e24a81b518818e0e"
+            url: "https://github.com/millicast/millicast-native-sdk/releases/download/v2.7.1/MillicastSDK-2.7.1.xcframework.zip",
+            checksum: "fd9e407fc1fdd12c085c19e01a3abd67a646746b1b7c844200d98e44e4809216"
         )
     ]
 )
